@@ -61,6 +61,10 @@ FIELDS = {
     "Urgentná medicína": {
         "Náuka o spoločnosti": "nos.json",
         "Biológia": "biologia-urgent.json"
+    },
+    "LF UK": {
+        "Biológia": "biologia-lfuk.json",
+        "Chémia": "chemia-lfuk.json"
     }
 }
 
